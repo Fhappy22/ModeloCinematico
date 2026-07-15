@@ -1,0 +1,2 @@
+[console_scripts]
+robot-biped = robot_biped.main:main
